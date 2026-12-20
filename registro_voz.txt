@@ -1,0 +1,83 @@
+Carpeta de destino: C:\ACompraCartagena
+Python: 3.12.10
+edge-tts: 7.4.2
+Convertidor de audio: listo
+voz_campana.mp3 convertida
+[ 1/75] OK  voz_bienvenida.mp3  ->  ¡Bienvenidos al Centro Comercial Bahía Popa! ¡Ajá, a comprar se dijo!
+[ 2/75] OK  voz_turno_blanco.mp3  ->  Turno de Blanco.
+[ 3/75] OK  voz_lista_blanco.mp3  ->  ¡Blanco ya tiene todas sus compras! Corre, corre, para el parqueadero.
+[ 4/75] OK  voz_gana_blanco.mp3  ->  ¡Blanco llegó al parqueadero y gana la partida! ¡Qué nota!
+[ 5/75] OK  voz_turno_rojo.mp3  ->  Turno de Rojo.
+[ 6/75] OK  voz_lista_rojo.mp3  ->  ¡Rojo ya tiene todas sus compras! Corre, corre, para el parqueadero.
+[ 7/75] OK  voz_gana_rojo.mp3  ->  ¡Rojo llegó al parqueadero y gana la partida! ¡Qué nota!
+[ 8/75] OK  voz_turno_azul.mp3  ->  Turno de Azul.
+[ 9/75] OK  voz_lista_azul.mp3  ->  ¡Azul ya tiene todas sus compras! Corre, corre, para el parqueadero.
+[10/75] OK  voz_gana_azul.mp3  ->  ¡Azul llegó al parqueadero y gana la partida! ¡Qué nota!
+[11/75] OK  voz_turno_verde.mp3  ->  Turno de Verde.
+[12/75] OK  voz_lista_verde.mp3  ->  ¡Verde ya tiene todas sus compras! Corre, corre, para el parqueadero.
+[13/75] OK  voz_gana_verde.mp3  ->  ¡Verde llegó al parqueadero y gana la partida! ¡Qué nota!
+[14/75] OK  voz_avanza_2.mp3  ->  Avanza hasta dos casillas.
+[15/75] OK  voz_avanza_3.mp3  ->  Avanza hasta tres casillas.
+[16/75] OK  voz_avanza_4.mp3  ->  Avanza hasta cuatro casillas.
+[17/75] OK  voz_avanza_5.mp3  ->  Avanza hasta cinco casillas.
+[18/75] OK  voz_avanza_6.mp3  ->  Avanza hasta seis casillas.
+[19/75] OK  voz_avanza_7.mp3  ->  Avanza hasta siete casillas.
+[20/75] OK  voz_avanza_8.mp3  ->  Avanza hasta ocho casillas.
+[21/75] OK  voz_avanza_9.mp3  ->  Avanza hasta nueve casillas.
+[22/75] OK  voz_avanza_10.mp3  ->  Avanza hasta diez casillas.
+[23/75] OK  voz_avanza_11.mp3  ->  Avanza hasta once casillas.
+[24/75] OK  voz_avanza_12.mp3  ->  Avanza hasta doce casillas.
+[25/75] OK  voz_banos.mp3  ->  Ve directo a los baños del primer piso.
+[26/75] OK  voz_cine.mp3  ->  ¡Plan de cine! Tú y un amigo van a Cinema Murallas, y cada uno gana una ficha de comida.
+[27/75] OK  voz_mueve_amigo.mp3  ->  Avanza, y después pon el peón de otro jugador donde quieras.
+[28/75] OK  voz_jugueteria.mp3  ->  Avanza, y manda a otro jugador a la Juguetería La Popa.
+[29/75] OK  voz_heladeria.mp3  ->  Avanza, y manda a otro jugador a la Heladería El Muelle.
+[30/75] OK  voz_alarma.mp3  ->  ¡Uy! Sonó la alarma de seguridad. Quédate quieto este turno.
+[31/75] OK  voz_todos_cajero.mp3  ->  ¡Todo el mundo al cajero del segundo piso!
+[32/75] OK  voz_oferta_01.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Sombreros El Corralito.
+[33/75] OK  voz_liq_01.mp3  ->  ¡Atención! Sombreros El Corralito entró en liquidación.
+[34/75] OK  voz_oferta_02.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Arepa'e Huevo Express.
+[35/75] OK  voz_liq_02.mp3  ->  ¡Atención! Arepa'e Huevo Express entró en liquidación.
+[36/75] OK  voz_oferta_03.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Parlantes La Champeta.
+[37/75] OK  voz_liq_03.mp3  ->  ¡Atención! Parlantes La Champeta entró en liquidación.
+[38/75] OK  voz_oferta_04.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Zapatería Getsemaní.
+[39/75] OK  voz_liq_04.mp3  ->  ¡Atención! Zapatería Getsemaní entró en liquidación.
+[40/75] OK  voz_oferta_05.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Óptica Bocagrande.
+[41/75] OK  voz_liq_05.mp3  ->  ¡Atención! Óptica Bocagrande entró en liquidación.
+[42/75] OK  voz_oferta_06.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Cocadas de la Esquina.
+[43/75] OK  voz_liq_06.mp3  ->  ¡Atención! Cocadas de la Esquina entró en liquidación.
+[44/75] OK  voz_oferta_07.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Boutique Palenquera.
+[45/75] OK  voz_liq_07.mp3  ->  ¡Atención! Boutique Palenquera entró en liquidación.
+[46/75] OK  voz_oferta_08.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Joyería Esmeralda.
+[47/75] OK  voz_liq_08.mp3  ->  ¡Atención! Joyería Esmeralda entró en liquidación.
+[48/75] OK  voz_oferta_09.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Papelería El Cabrero.
+[49/75] OK  voz_liq_09.mp3  ->  ¡Atención! Papelería El Cabrero entró en liquidación.
+[50/75] OK  voz_oferta_10.mp3  ->  ¡Atención, clientes! Ahora hay oferta en TecnoBahía.
+[51/75] OK  voz_liq_10.mp3  ->  ¡Atención! TecnoBahía entró en liquidación.
+[52/75] OK  voz_oferta_11.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Juguetería La Popa.
+[53/75] OK  voz_liq_11.mp3  ->  ¡Atención! Juguetería La Popa entró en liquidación.
+[54/75] OK  voz_oferta_12.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Deportes Manga.
+[55/75] OK  voz_liq_12.mp3  ->  ¡Atención! Deportes Manga entró en liquidación.
+[56/75] OK  voz_oferta_13.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Librería Macondo.
+[57/75] OK  voz_liq_13.mp3  ->  ¡Atención! Librería Macondo entró en liquidación.
+[58/75] OK  voz_oferta_14.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Perfumería Brisa Marina.
+[59/75] OK  voz_liq_14.mp3  ->  ¡Atención! Perfumería Brisa Marina entró en liquidación.
+[60/75] OK  voz_oferta_15.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Cinema Murallas.
+[61/75] OK  voz_liq_15.mp3  ->  ¡Atención! Cinema Murallas entró en liquidación.
+[62/75] OK  voz_oferta_16.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Heladería El Muelle.
+[63/75] OK  voz_liq_16.mp3  ->  ¡Atención! Heladería El Muelle entró en liquidación.
+[64/75] OK  voz_oferta_17.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Hogar Cielo y Mar.
+[65/75] OK  voz_liq_17.mp3  ->  ¡Atención! Hogar Cielo y Mar entró en liquidación.
+[66/75] OK  voz_oferta_18.mp3  ->  ¡Atención, clientes! Ahora hay oferta en Mascotas La Ciénaga.
+[67/75] OK  voz_liq_18.mp3  ->  ¡Atención! Mascotas La Ciénaga entró en liquidación.
+[68/75] OK  voz_compra_ok.mp3  ->  ¡Listo! Gracias por su compra.
+[69/75] OK  voz_compra_sorpresa.mp3  ->  ¡Sorpresa! Le cobramos precio de liquidación.
+[70/75] OK  voz_compra_agotado.mp3  ->  Uy, se acabó. Vuelva más tarde.
+[71/75] OK  voz_compra_fila.mp3  ->  ¡Eche, qué fila tan larga! Mejor vuelva después.
+[72/75] OK  voz_compra_sistema.mp3  ->  Se cayó el sistema de la caja. Intente en otro turno.
+[73/75] OK  voz_cajero.mp3  ->  Retire su dinero. Gracias por usar el cajero.
+[74/75] OK  voz_cajero_poco.mp3  ->  Ya va mucho rato en el cajero: solo le damos veinte.
+[75/75] OK  voz_comida.mp3  ->  ¡Qué rico! Con esa energía avanzas tres casillas más.
+
+Listo: 75 de 75 frases generadas en C:\ACompraCartagena
+Ahora cierra TTS, borra Documentos\My Games\Tabletop Simulator\Mods\Audio y vuelve a cargar la partida.

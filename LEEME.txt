@@ -1,0 +1,90 @@
+CÓMO INSTALAR ¡A COMPRAR, CARTAGENA! EN TABLETOP SIMULATOR
+
+1. Crea la carpeta  C:\ACompraCartagena  y copia ahí TODOS los archivos .obj, .jpg, los ui_*.png y los voz_*.mp3 de este zip
+   (menos "A Comprar Cartagena.png", que es la miniatura).
+2. Copia  "A Comprar Cartagena.json"  y  "A Comprar Cartagena.png"  en:
+   Documentos\My Games\Tabletop Simulator\Saves
+3. Abre TTS > Crear > Un jugador (o Multijugador) > Juegos > Partidas guardadas > A Comprar, Cartagena
+   La primera carga tarda unos segundos: el script acomoda la maqueta, la base y arranca las animaciones.
+
+PARA JUGAR ONLINE CON AMIGOS
+Tus amigos no tienen los archivos de tu carpeta. Con la partida abierta, usa en TTS
+Modding > "Upload All Loaded Files" (subir todos los archivos cargados a tu Steam Cloud) y luego
+guarda la partida. Si tu versión no tiene esa opción, sube cada archivo con Modding > Cloud Manager
+y pega los enlaces en cada objeto (clic derecho > Custom).
+
+VOZ DEL ALTAVOZ
+El Altavoz habla usando el reproductor de música de Tabletop Simulator: todos en la mesa lo escuchan.
+Sube el volumen de "Music" en las opciones de sonido de TTS si no lo oyes. El botón «Voz» lo apaga.
+
+VOZ NATURAL (recomendado): copia también generar_voces.py y GENERAR_VOZ_NATURAL.bat a C:\ACompraCartagena
+y dale doble clic a GENERAR_VOZ_NATURAL.bat (necesita internet y Python 3). Reemplaza las 75 frases
+robóticas por la voz neuronal de Salomé (español de Colombia). Tarda un par de minutos.
+
+ANIMACIONES
+Las decoraciones de los techos giran o se mueven, el agua de la fuente gira, dos carros entran y salen
+del parqueadero, unas gaviotas vuelan sobre el mall y una avioneta pasa con su pancarta.
+El botón de animaciones en el panel del Altavoz cambia entre fluidas, ligeras y apagadas.
+
+Si la maqueta aparece girada (el letrero de espaldas), desbloquéala (clic derecho > Toggle Lock),
+gírala 180° con la herramienta de rotar, vuelve a bloquearla, guarda y recarga la partida.
+
+
+¡A COMPRAR, CARTAGENA!  -  Reglas (2 a 4 jugadores)
+
+OBJETIVO
+Comprar 6 artículos de tu lista y ser el primero en volver al Parqueadero (P).
+
+PREPARACIÓN
+1. Siéntense en Blanco, Rojo, Azul o Verde. El anfitrión pulsa «Nueva partida».
+2. Cada uno recibe $150 y una lista secreta de 6 artículos (la ves en tu panel, a la derecha).
+   Cada artículo tiene tres precios: normal / oferta / liquidación.
+3. Los peones arrancan en el Parqueadero. Al empezar, el Altavoz pone 2 tiendas en OFERTA
+   y 1 en LIQUIDACIÓN (se ven arriba, en la barra del Altavoz). Durante la partida van cambiando.
+
+TU TURNO
+1. Pulsa «Altavoz». Te dirá una de dos cosas:
+   - Avanza HASTA cierto número de casillas, o
+   - Ve a un lugar específico (y a veces mueve también a otro jugador).
+2. Mueve tu peón. Puedes ir en cualquier dirección por el pasillo, pasar por casillas ocupadas
+   y compartirlas. A las tiendas solo se entra por su casilla de entrada (la del número).
+3. Haz UNA acción si estás en el lugar correcto:
+   - Comprar: pulsa el artículo en tu lista estando en la entrada de esa tienda.
+   - Cajero: en la casilla $ del piso 2.
+   - Tomar comida: en Arepa'e Huevo Express (2), Cinema Murallas (15) o Heladería El Muelle (16).
+4. Pulsa «Terminar turno».
+En tu primer turno el Altavoz siempre te dice que avances casillas.
+
+ESCALERAS ELÉCTRICAS
+E1 y E2 conectan los dos pisos. Pasar de una E a su pareja cuenta como 1 casilla.
+
+COMPRAR
+Pagas el precio de la tienda en ese momento: normal, oferta o liquidación.
+Pero en la caja puede pasar algo:
+- Todo bien: compras.
+- Sorpresa: te cobran precio de liquidación aunque la tienda no esté en liquidación.
+- Mala suerte (agotado, fila larga...): no compras; puedes quedarte y volver a intentar otro turno.
+Si no te alcanza la plata, no puedes comprar.
+
+CAJERO (casilla $, piso 2)
+Te da una cantidad al azar. Puedes quedarte varios turnos, pero desde el tercer turno
+seguido solo te da $20. Para volver a recibir lo completo, sal y regresa.
+
+FICHAS DE COMIDA
+Máximo 2 por jugador. Cuando el Altavoz te diga «avanza hasta N», puedes pulsar
+«Usar comida» para sumar hasta 3 casillas.
+
+ÓRDENES ESPECIALES DEL ALTAVOZ
+- Baños: ve a la casilla WC (piso 1).
+- Cine con un amigo: tú y otro jugador van a Cinema Murallas y cada uno gana comida
+  (a ti se te suma sola; al amigo dásela escribiendo en el chat  !comida rojo  , etc.).
+- Avanza y manda a un amigo: mueves y luego pones el peón de otro jugador donde diga
+  (cualquier casilla, Juguetería La Popa o Heladería El Muelle; en la heladería puede tomar comida).
+- Alarma de seguridad: no te mueves este turno.
+- ¡Todos al cajero!: todos van a la casilla $ y cada uno recibe la misma cantidad.
+
+GANAR
+Con tus 6 compras, llega al Parqueadero y pulsa «Llegué al parqueadero». ¡El primero gana!
+
+Nota: el movimiento es por honor, como en un juego de mesa. El script lleva la plata, las listas,
+los precios, la comida y los turnos.

@@ -1,0 +1,1922 @@
+{
+ "SaveName": "A Comprar, Cartagena",
+ "CustomUIAssets": [
+  {
+   "Type": 0,
+   "Name": "ui_altavoz_cab",
+   "URL": "file:///C:/ACompraCartagena/ui_altavoz_cab.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_altavoz_fondo",
+   "URL": "file:///C:/ACompraCartagena/ui_altavoz_fondo.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_btn_amarillo",
+   "URL": "file:///C:/ACompraCartagena/ui_btn_amarillo.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_btn_azul",
+   "URL": "file:///C:/ACompraCartagena/ui_btn_azul.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_btn_blanco",
+   "URL": "file:///C:/ACompraCartagena/ui_btn_blanco.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_btn_gris",
+   "URL": "file:///C:/ACompraCartagena/ui_btn_gris.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_btn_mini",
+   "URL": "file:///C:/ACompraCartagena/ui_btn_mini.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_btn_naranja",
+   "URL": "file:///C:/ACompraCartagena/ui_btn_naranja.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_btn_rosado",
+   "URL": "file:///C:/ACompraCartagena/ui_btn_rosado.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_btn_verde",
+   "URL": "file:///C:/ACompraCartagena/ui_btn_verde.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_cabecera",
+   "URL": "file:///C:/ACompraCartagena/ui_cabecera.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_comida_no",
+   "URL": "file:///C:/ACompraCartagena/ui_comida_no.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_comida_si",
+   "URL": "file:///C:/ACompraCartagena/ui_comida_si.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ficha",
+   "URL": "file:///C:/ACompraCartagena/ui_ficha.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_fila_liq",
+   "URL": "file:///C:/ACompraCartagena/ui_fila_liq.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_fila_normal",
+   "URL": "file:///C:/ACompraCartagena/ui_fila_normal.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_fila_oferta",
+   "URL": "file:///C:/ACompraCartagena/ui_fila_oferta.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_fila_ok",
+   "URL": "file:///C:/ACompraCartagena/ui_fila_ok.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_fila_vacia",
+   "URL": "file:///C:/ACompraCartagena/ui_fila_vacia.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_globo",
+   "URL": "file:///C:/ACompraCartagena/ui_globo.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico01",
+   "URL": "file:///C:/ACompraCartagena/ui_ico01.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico02",
+   "URL": "file:///C:/ACompraCartagena/ui_ico02.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico03",
+   "URL": "file:///C:/ACompraCartagena/ui_ico03.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico04",
+   "URL": "file:///C:/ACompraCartagena/ui_ico04.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico05",
+   "URL": "file:///C:/ACompraCartagena/ui_ico05.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico06",
+   "URL": "file:///C:/ACompraCartagena/ui_ico06.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico07",
+   "URL": "file:///C:/ACompraCartagena/ui_ico07.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico08",
+   "URL": "file:///C:/ACompraCartagena/ui_ico08.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico09",
+   "URL": "file:///C:/ACompraCartagena/ui_ico09.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico10",
+   "URL": "file:///C:/ACompraCartagena/ui_ico10.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico11",
+   "URL": "file:///C:/ACompraCartagena/ui_ico11.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico12",
+   "URL": "file:///C:/ACompraCartagena/ui_ico12.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico13",
+   "URL": "file:///C:/ACompraCartagena/ui_ico13.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico14",
+   "URL": "file:///C:/ACompraCartagena/ui_ico14.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico15",
+   "URL": "file:///C:/ACompraCartagena/ui_ico15.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico16",
+   "URL": "file:///C:/ACompraCartagena/ui_ico16.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico17",
+   "URL": "file:///C:/ACompraCartagena/ui_ico17.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_ico18",
+   "URL": "file:///C:/ACompraCartagena/ui_ico18.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_panel",
+   "URL": "file:///C:/ACompraCartagena/ui_panel.png"
+  },
+  {
+   "Type": 0,
+   "Name": "ui_plata",
+   "URL": "file:///C:/ACompraCartagena/ui_plata.png"
+  }
+ ],
+ "EpochTime": 0,
+ "Date": "12/20/2026 1:40:00 AM",
+ "VersionNumber": "v13.2",
+ "GameMode": "A Comprar, Cartagena",
+ "GameType": "Game",
+ "GameComplexity": "",
+ "Tags": [],
+ "Gravity": 0.5,
+ "PlayArea": 0.6,
+ "Table": "Table_RPG",
+ "Sky": "Sky_Museum",
+ "Note": "",
+ "TabStates": {
+  "0": {
+   "title": "Reglas",
+   "body": "¡A COMPRAR, CARTAGENA!  -  Reglas (2 a 4 jugadores)\n\nOBJETIVO\nComprar 6 artículos de tu lista y ser el primero en volver al Parqueadero (P).\n\nPREPARACIÓN\n1. Siéntense en Blanco, Rojo, Azul o Verde. El anfitrión pulsa «Nueva partida».\n2. Cada uno recibe $150 y una lista secreta de 6 artículos (la ves en tu panel, a la derecha).\n   Cada artículo tiene tres precios: normal / oferta / liquidación.\n3. Los peones arrancan en el Parqueadero. Al empezar, el Altavoz pone 2 tiendas en OFERTA\n   y 1 en LIQUIDACIÓN (se ven arriba, en la barra del Altavoz). Durante la partida van cambiando.\n\nTU TURNO\n1. Pulsa «Altavoz». Te dirá una de dos cosas:\n   - Avanza HASTA cierto número de casillas, o\n   - Ve a un lugar específico (y a veces mueve también a otro jugador).\n2. Mueve tu peón. Puedes ir en cualquier dirección por el pasillo, pasar por casillas ocupadas\n   y compartirlas. A las tiendas solo se entra por su casilla de entrada (la del número).\n3. Haz UNA acción si estás en el lugar correcto:\n   - Comprar: pulsa el artículo en tu lista estando en la entrada de esa tienda.\n   - Cajero: en la casilla $ del piso 2.\n   - Tomar comida: en Arepa'e Huevo Express (2), Cinema Murallas (15) o Heladería El Muelle (16).\n4. Pulsa «Terminar turno».\nEn tu primer turno el Altavoz siempre te dice que avances casillas.\n\nESCALERAS ELÉCTRICAS\nE1 y E2 conectan los dos pisos. Pasar de una E a su pareja cuenta como 1 casilla.\n\nCOMPRAR\nPagas el precio de la tienda en ese momento: normal, oferta o liquidación.\nPero en la caja puede pasar algo:\n- Todo bien: compras.\n- Sorpresa: te cobran precio de liquidación aunque la tienda no esté en liquidación.\n- Mala suerte (agotado, fila larga...): no compras; puedes quedarte y volver a intentar otro turno.\nSi no te alcanza la plata, no puedes comprar.\n\nCAJERO (casilla $, piso 2)\nTe da una cantidad al azar. Puedes quedarte varios turnos, pero desde el tercer turno\nseguido solo te da $20. Para volver a recibir lo completo, sal y regresa.\n\nFICHAS DE COMIDA\nMáximo 2 por jugador. Cuando el Altavoz te diga «avanza hasta N», puedes pulsar\n«Usar comida» para sumar hasta 3 casillas.\n\nÓRDENES ESPECIALES DEL ALTAVOZ\n- Baños: ve a la casilla WC (piso 1).\n- Cine con un amigo: tú y otro jugador van a Cinema Murallas y cada uno gana comida\n  (a ti se te suma sola; al amigo dásela escribiendo en el chat  !comida rojo  , etc.).\n- Avanza y manda a un amigo: mueves y luego pones el peón de otro jugador donde diga\n  (cualquier casilla, Juguetería La Popa o Heladería El Muelle; en la heladería puede tomar comida).\n- Alarma de seguridad: no te mueves este turno.\n- ¡Todos al cajero!: todos van a la casilla $ y cada uno recibe la misma cantidad.\n\nGANAR\nCon tus 6 compras, llega al Parqueadero y pulsa «Llegué al parqueadero». ¡El primero gana!\n\nNota: el movimiento es por honor, como en un juego de mesa. El script lleva la plata, las listas,\nlos precios, la comida y los turnos.\n",
+   "color": "Grey",
+   "visibleColor": {
+    "r": 0.5,
+    "g": 0.5,
+    "b": 0.5
+   },
+   "id": 0
+  }
+ },
+ "LuaScript": "--[[ ¡A COMPRAR, CARTAGENA!  -  Script global (juego original para Tabletop Simulator)\n     El \"Altavoz\" hace de unidad electrónica: dice cómo moverse, maneja ofertas,\n     liquidación, cajero, compras, fichas de comida y turnos. ]]\n\nlocal TIENDAS = {\n    {num=1, nombre=\"Sombreros El Corralito\", item=\"Sombrero vueltiao\", precio=60, oferta=40, liq=30},\n    {num=2, nombre=\"Arepa'e Huevo Express\", item=\"Combo de arepas\", precio=15, oferta=10, liq=10},\n    {num=3, nombre=\"Parlantes La Champeta\", item=\"Parlante portátil\", precio=90, oferta=65, liq=45},\n    {num=4, nombre=\"Zapatería Getsemaní\", item=\"Abarcas\", precio=50, oferta=35, liq=25},\n    {num=5, nombre=\"Óptica Bocagrande\", item=\"Gafas de sol\", precio=70, oferta=50, liq=35},\n    {num=6, nombre=\"Cocadas de la Esquina\", item=\"Caja de cocadas\", precio=20, oferta=15, liq=10},\n    {num=7, nombre=\"Boutique Palenquera\", item=\"Vestido de colores\", precio=80, oferta=55, liq=40},\n    {num=8, nombre=\"Joyería Esmeralda\", item=\"Collar de esmeraldas\", precio=100, oferta=70, liq=50},\n    {num=9, nombre=\"Papelería El Cabrero\", item=\"Kit escolar\", precio=25, oferta=20, liq=10},\n    {num=10, nombre=\"TecnoBahía\", item=\"Audífonos\", precio=85, oferta=60, liq=40},\n    {num=11, nombre=\"Juguetería La Popa\", item=\"Balón de fútbol\", precio=35, oferta=25, liq=20},\n    {num=12, nombre=\"Deportes Manga\", item=\"Guayos\", precio=75, oferta=50, liq=40},\n    {num=13, nombre=\"Librería Macondo\", item=\"Libro de cuentos\", precio=30, oferta=20, liq=15},\n    {num=14, nombre=\"Perfumería Brisa Marina\", item=\"Perfume\", precio=65, oferta=45, liq=30},\n    {num=15, nombre=\"Cinema Murallas\", item=\"Boletas de cine\", precio=20, oferta=15, liq=10},\n    {num=16, nombre=\"Heladería El Muelle\", item=\"Helado de corozo\", precio=10, oferta=5, liq=5},\n    {num=17, nombre=\"Hogar Cielo y Mar\", item=\"Hamaca\", precio=55, oferta=40, liq=30},\n    {num=18, nombre=\"Mascotas La Ciénaga\", item=\"Collar para perro\", precio=25, oferta=20, liq=10},\n}\nlocal DINERO_INICIAL  = 150\nlocal ITEMS           = 6\nlocal ANCHO_TABLERO   = 43.43\nlocal TABLERO_GUID    = \"b0a4d1\"\nlocal P_FRAC          = {0.2493, 0.6789}\n\nlocal COLORES = {\"White\",\"Red\",\"Blue\",\"Green\"}\nlocal NOMBRE  = {White=\"Blanco\", Red=\"Rojo\", Blue=\"Azul\", Green=\"Verde\"}\nlocal PEONES  = {White=\"a10001\", Red=\"a10002\", Blue=\"a10003\", Green=\"a10004\"}\n\n-- lugares especiales (números de tienda)\nlocal T_COMIDA   = {[2]=true, [15]=true, [16]=true}   -- Arepa'e Huevo, Cinema Murallas, Heladería\nlocal T_CINE     = 15\nlocal T_HELADO   = 16\nlocal T_JUGUETES = 11\nlocal MAX_COMIDA = 2\nlocal ATM_MONTOS = {40, 50, 60, 80, 100}\n\nstate = nil\n\n------------------------------------------------------------ utilidades\nlocal function plata(n) return \"$\" .. tostring(math.floor(n + 0.5)) end\nlocal function nom(c) return NOMBRE[c] or c end\nlocal function rgb(c) return Color.fromString(c) end\nlocal function actual() return state and state.jugadores[state.turno] end\nlocal function tn(t) return TIENDAS[t].nombre .. \" (\" .. t .. \")\" end\n\nlocal function anunciar(txt)\n    state.anuncio = txt\n    broadcastToAll(\"[ffd23f]ALTAVOZ:[-] \" .. txt, {1, 1, 1})\nend\nlocal function avisar(color, txt) broadcastToColor(txt, color, {1, 0.8, 0.4}) end\n\nlocal function esOferta(t)\n    for _, x in ipairs(state.ofertas) do if x == t then return true end end\n    return false\nend\n\nlocal function precioDe(t)\n    local ti = TIENDAS[t]\n    if state.liquidacion == t then return ti.liq, \"LIQUIDACIÓN\" end\n    if esOferta(t) then return ti.oferta, \"OFERTA\" end\n    return ti.precio, \"normal\"\nend\n\n------------------------------------------------------------ tablero, base y decoración animada\nlocal BASE_GUID = \"b0a4d2\"\n-- piezas animadas: tipo giro / vaiven / rebote / carro ; v = grados por segundo\nlocal ANIM = {\n    {g=\"c00001\", giro=25},                 {g=\"c00002\", giro=40, bob=0.06, f=0.8},\n    {g=\"c00003\", rebote=0.06, f=2.0},      {g=\"c00004\", vaiven=15, f=0.5},\n    {g=\"c00005\", giro=30},                 {g=\"c00006\", giro=20},\n    {g=\"c00007\", giro=35},                 {g=\"c00008\", giro=60, bob=0.1, f=0.6},\n    {g=\"c00009\", vaiven=12, f=0.6},        {g=\"c00010\", rebote=0.05, f=2.0, vaiven=8},\n    {g=\"c00011\", bob=0.06, f=0.7},         {g=\"c00012\", rebote=0.3, f=1.2, giro=90},\n    {g=\"c00013\", vaiven=8, f=0.4},         {g=\"c00014\", giro=30, bob=0.05, f=0.9},\n    {g=\"c00015\", rebote=0.06, f=3.0},      {g=\"c00016\", giro=25, bob=0.08, f=0.7},\n    {g=\"c00017\", vaiven=10, f=0.4},        {g=\"c00018\", giro=45, bob=0.06, f=1.0},\n    {g=\"c00019\", giro=40, bob=0.03, f=1.5},\n    {g=\"c00020\", carro=1.4, f=0.12, fase=0},  {g=\"c00021\", carro=-1.4, f=0.1, fase=2},\n}\nlocal VUELO = {\n    {g=\"c00022\", r=9,  h=3.5, w=0.35, fase=0,   ladeo=18},\n    {g=\"c00023\", r=12, h=4.5, w=0.28, fase=2.1, ladeo=14},\n    {g=\"c00024\", r=7,  h=3.0, w=0.45, fase=4.0, ladeo=22},\n    {g=\"c00025\", r=30, h=9.0, w=0.09, fase=1.0, ladeo=10},\n}\nlocal animOn = true\nlocal animModo = 1          -- 1 = fluidas (cada fotograma), 2 = ligeras (1 de cada 3), 3 = apagadas\nlocal animListo = false\nlocal centro, techo = nil, 0\nlocal escala = 1.0          -- tamaño actual de la maqueta respecto al modelo original\nlocal cuadro = 0\n\nlocal atan2 = math.atan2 or function(y, x) return math.atan(y, x) end\n\nlocal function reloj()\n    local ok, t = pcall(function() return Time.time end)\n    if ok and type(t) == \"number\" then return t end\n    return os.clock()\nend\n\nlocal function todasDecor()\n    local l = {}\n    for _, a in ipairs(ANIM) do table.insert(l, a.g) end\n    for _, a in ipairs(VUELO) do table.insert(l, a.g) end\n    return l\nend\n\nlocal function cargado(g)\n    local o = getObjectFromGUID(g)\n    return (o == nil) or (not o.loading_custom)\nend\n\nlocal function rotY(x, z, grados)\n    local r = math.rad(grados)\n    return x * math.cos(r) + z * math.sin(r), -x * math.sin(r) + z * math.cos(r)\nend\n\nlocal function tick()\n    if not animOn or not animListo then return end\n    local t = reloj()\n    for _, a in ipairs(ANIM) do\n        local o = a.obj\n        if o and a.piv then\n            local th, dy, dz = 0, 0, 0\n            if a.giro then th = th + a.giro * t end\n            if a.vaiven then th = th + a.vaiven * math.sin(2 * math.pi * (a.f or 0.5) * t) end\n            if a.bob then dy = dy + a.bob * escala * math.sin(2 * math.pi * (a.f or 1) * t) end\n            if a.rebote then dy = dy + a.rebote * escala * math.abs(math.sin(math.pi * (a.f or 1) * t)) end\n            if a.carro then\n                local c = math.sin(2 * math.pi * a.f * t + (a.fase or 0))\n                c = math.max(-1, math.min(1, c * 1.6))      -- se queda quieto un rato en cada extremo\n                dz = a.carro * escala * (c + 1) / 2\n            end\n            local px, pz = a.p0.x - a.piv.x, a.p0.z - a.piv.z\n            px, pz = rotY(px, pz, th)\n            local ox, oz = 0, 0\n            if dz ~= 0 then ox, oz = math.sin(math.rad(a.r0.y)) * dz, math.cos(math.rad(a.r0.y)) * dz end\n            o.setPosition({a.piv.x + px + ox, a.p0.y + dy, a.piv.z + pz + oz})\n            o.setRotation({a.r0.x, a.r0.y + th, a.r0.z})\n        end\n    end\n    if centro then\n        for _, v in ipairs(VUELO) do\n            local o = v.obj\n            if o then\n                local ph = v.w * t + v.fase\n                local x = centro.x + v.r * escala * math.cos(ph)\n                local z = centro.z + v.r * escala * math.sin(ph)\n                local y = techo + v.h * escala + 0.4 * escala * math.sin(t * 1.3 + v.fase)\n                local vx, vz = -math.sin(ph), math.cos(ph)\n                o.setPosition({x, y, z})\n                o.setRotation({0, math.deg(atan2(vx, vz)), -v.ladeo})\n            end\n        end\n    end\nend\n\nlocal function restaurarDecor()\n    for _, a in ipairs(ANIM) do\n        if a.obj and a.p0 then a.obj.setPosition(a.p0); a.obj.setRotation(a.r0) end\n    end\nend\n\nlocal NOMBRE_MODO = {\"Animaciones: fluidas\", \"Animaciones: ligeras\", \"Animaciones: no\"}\nfunction toggleAnim(player)\n    animModo = animModo % 3 + 1\n    animOn = animModo ~= 3\n    if not animOn then restaurarDecor() end\n    UI.setValue(\"btnAnim\", NOMBRE_MODO[animModo])\n    local txt = {\"Animaciones fluidas (cada fotograma).\", \"Animaciones ligeras (para computadores lentos o partidas online).\", \"Animaciones apagadas.\"}\n    broadcastToColor(txt[animModo], player.color, {0.8, 0.9, 1})\nend\n\nfunction onUpdate()\n    if not animOn or not animListo then return end\n    cuadro = cuadro + 1\n    if animModo == 2 and cuadro % 3 ~= 0 then return end\n    tick()\nend\n\nlocal function prepararDecor(b)\n    local p, r, s = b.getPosition(), b.getRotation(), b.getScale()\n    for _, g in ipairs(todasDecor()) do\n        local o = getObjectFromGUID(g)\n        if o then\n            o.setPosition(p); o.setRotation(r); o.setScale(s)\n            pcall(function() o.interactable = false end)\n        end\n    end\n    Wait.frames(function()\n        for _, a in ipairs(ANIM) do\n            local o = getObjectFromGUID(a.g)\n            if o then\n                a.obj = o\n                local bo = o.getBounds()\n                a.piv = {x = bo.center.x, y = bo.center.y, z = bo.center.z}\n                local pp, rr = o.getPosition(), o.getRotation()\n                a.p0 = {x = pp.x, y = pp.y, z = pp.z}\n                a.r0 = {x = rr.x, y = rr.y, z = rr.z}\n            end\n        end\n        for _, v in ipairs(VUELO) do v.obj = getObjectFromGUID(v.g) end\n        local bo = b.getBounds()\n        centro = {x = bo.center.x, z = bo.center.z}\n        techo = bo.center.y + bo.size.y / 2\n        animListo = true\n    end, 10)\nend\n\nlocal function esNuestro(o)\n    if o == nil then return false end\n    local g = o.getGUID and o.getGUID() or nil\n    if g == TABLERO_GUID or g == BASE_GUID then return true end\n    for _, x in ipairs(todasDecor()) do if x == g then return true end end\n    for _, x in pairs(PEONES) do if x == g then return true end end\n    return false\nend\n\nlocal function alturaMesa(x, z)\n    -- rayo hacia abajo en el centro del tablero: ignora nuestras piezas y toma la superficie más alta que queda (el paño)\n    local hits = Physics.cast({origin = {x, 60, z}, direction = {0, -1, 0}, type = 1, max_distance = 120})\n    local mesa = nil\n    for _, h in ipairs(hits or {}) do\n        if not esNuestro(h.hit_object) then\n            if mesa == nil or h.point.y > mesa then mesa = h.point.y end\n        end\n    end\n    return mesa\nend\n\nlocal function medidasMesa()\n    local ok, t = pcall(function() return Tables.getTableObject() end)\n    if ok and t then\n        local ok2, bo = pcall(function() return t.getBounds() end)\n        if ok2 and bo and bo.size.x > 1 then return bo.size.x, bo.size.z end\n    end\n    return nil\nend\n\nlocal function ajustarTablero()\n    local b = getObjectFromGUID(TABLERO_GUID)\n    if not b then return end\n    local base = getObjectFromGUID(BASE_GUID)\n    pcall(function() b.interactable = false end)\n    if base then pcall(function() base.interactable = false end) end\n    Wait.condition(function()\n        -- 1) tamaño: que la base quepa dentro del paño de la mesa (con margen)\n        local ref = base or b\n        local bo = ref.getBounds()\n        local s = b.getScale()\n        local f = 1\n        local tw, td = medidasMesa()\n        if tw and bo.size.x > 0.1 then\n            f = math.min(0.80 * tw / bo.size.x, 0.80 * td / bo.size.z)\n        elseif bo.size.x > 0.1 then\n            f = 38 / bo.size.x\n        end\n        if math.abs(f - 1) > 0.01 then b.setScale({s.x * f, s.y * f, s.z * f}) end\n        local nuevaS = b.getScale()\n        escala = nuevaS.x\n        Wait.frames(function()\n            -- 2) centrar en la mesa y que la base siga a la maqueta\n            local p = b.getPosition()\n            if base then base.setScale(b.getScale()); base.setRotation(b.getRotation()); base.setPosition(p) end\n            Wait.frames(function()\n                local r = base or b\n                local bo2 = r.getBounds()\n                local dx, dz = -bo2.center.x, -bo2.center.z\n                local pp = b.getPosition()\n                b.setPosition({pp.x + dx, pp.y, pp.z + dz})\n                if base then base.setPosition({pp.x + dx, pp.y, pp.z + dz}) end\n                Wait.frames(function()\n                    -- 3) apoyar todo sobre el paño\n                    pcall(function()\n                        local bo3 = r.getBounds()\n                        local mesa = alturaMesa(bo3.center.x, bo3.center.z)\n                        if mesa then\n                            local abajo = bo3.center.y - bo3.size.y / 2\n                            if math.abs(abajo - mesa) > 0.01 then\n                                for _, o in ipairs({b, base}) do\n                                    if o then local q = o.getPosition(); o.setPosition({q.x, q.y + (mesa - abajo) + 0.01, q.z}) end\n                                end\n                            end\n                        end\n                    end)\n                    -- peones a escala\n                    for _, g in pairs(PEONES) do\n                        local pe = getObjectFromGUID(g)\n                        if pe then pe.setScale({0.85 * escala, 0.85 * escala, 0.85 * escala}) end\n                    end\n                    Wait.frames(function() prepararDecor(b) end, 3)\n                end, 3)\n            end, 3)\n        end, 3)\n    end, function()\n        if b.loading_custom or (base and base.loading_custom) then return false end\n        for _, g in ipairs(todasDecor()) do if not cargado(g) then return false end end\n        return true\n    end, 60)\nend\n\n-- Tabletop Simulator puede invertir ejes al importar el modelo: se detecta con la tienda 1 (esquina superior izquierda del modelo)\nlocal function orientacion(b)\n    local bo = b.getBounds()\n    local sx, sz = 1, 1\n    local ref = getObjectFromGUID(\"c00001\")\n    if ref then\n        local rb = ref.getBounds()\n        if rb.center.x > bo.center.x then sx = -1 end   -- en el modelo la tienda 1 está a la izquierda (x negativa)\n        if rb.center.z > bo.center.z then sz = -1 end   -- y hacia el letrero (z negativa)\n    end\n    return sx, sz, bo\nend\n\nlocal function posicionP(k)\n    local b = getObjectFromGUID(TABLERO_GUID)\n    if not b then return {k * 1.2 - 4, 3, -14} end\n    local sx, sz, bo = orientacion(b)\n    local x = bo.center.x + sx * (P_FRAC[1] - 0.5) * bo.size.x\n    local z = bo.center.z + sz * (P_FRAC[2] - 0.5) * bo.size.z\n    local e = escala or 1\n    -- en fila sobre el pasillo, centrados en la P (el pasillo va a lo largo del eje x del modelo)\n    local dx = sx * (k - 2.5) * 0.62 * e\n    return {x + dx, bo.center.y - bo.size.y / 2 + 1.4 * e, z}\nend\n\nlocal function resaltarPeon(c)\n    local o = getObjectFromGUID(PEONES[c] or \"\")\n    if o then pcall(function() o.highlightOn(c, 4) end) end\nend\n\n------------------------------------------------------------ peones: si quedan flotando, bajarlos a la casilla\n-- medidas del modelo (sin escalar): piso 1 a la izquierda, piso 2 a la derecha y elevado\nlocal PISO1 = {x0 = -21.34, x1 = -0.44, z0 = -10.45, z1 = 13.09, y = 0.30}\nlocal PISO2 = {x0 = 0.44, x1 = 21.34, z0 = -10.45, z1 = 13.09, y = 3.30}\n\nlocal function corregirPeon(o)\n    local b = getObjectFromGUID(TABLERO_GUID)\n    if not b or not o then return end\n    local sx, sz = orientacion(b)\n    local p = b.getPosition()\n    local e = escala or 1\n    local ob = o.getBounds()\n    local lx = sx * (ob.center.x - p.x) / e\n    local lz = sz * (ob.center.z - p.z) / e\n    local piso = nil\n    for _, f in ipairs({PISO1, PISO2}) do\n        if lx >= f.x0 and lx <= f.x1 and lz >= f.z0 and lz <= f.z1 then piso = f end\n    end\n    if not piso then return end\n    local suelo = p.y + piso.y * e\n    local abajo = ob.center.y - ob.size.y / 2\n    if abajo - suelo > 0.25 * e and abajo - suelo < 8 * e then\n        local q = o.getPosition()\n        o.setPosition({q.x, q.y - (abajo - suelo) + 0.02, q.z})\n        pcall(function() o.setVelocity({0, 0, 0}); o.setAngularVelocity({0, 0, 0}) end)\n    end\nend\n\nfunction onObjectDrop(color, o)\n    if not o then return end\n    local g = o.getGUID()\n    for _, pg in pairs(PEONES) do\n        if pg == g then\n            Wait.time(function() corregirPeon(o) end, 0.7)\n            return\n        end\n    end\nend\n\n------------------------------------------------------------ interfaz\nfunction refrescarTodo()\n    if not state then return end\n    local c0 = actual()\n    local ofs = {}\n    for _, t in ipairs(state.ofertas) do table.insert(ofs, TIENDAS[t].nombre) end\n    local est = state.ganador and (\"GANADOR: \" .. nom(state.ganador)) or (\"Turno de: \" .. nom(c0))\n    est = est .. \"\\nOfertas: \" .. table.concat(ofs, \", \") ..\n          \"\\nLiquidación: \" .. (state.liquidacion and TIENDAS[state.liquidacion].nombre or \"-\")\n    UI.setValue(\"estado\", est)\n    UI.setValue(\"anuncio\", state.anuncio or \"\")\n\n    for _, c in ipairs(COLORES) do\n        local juega = state.listas[c] ~= nil\n        UI.setAttribute(\"panel_\" .. c, \"active\", juega and \"true\" or \"false\")\n        if juega then\n            local turno = (c == c0 and not state.ganador)\n            UI.setValue(\"titulo_\" .. c, nom(c) .. (turno and \"   ·   ¡tu turno!\" or \"\"))\n            UI.setValue(\"plata_\" .. c, plata(state.plata[c]))\n            UI.setAttribute(\"com1_\" .. c, \"image\", state.comida[c] >= 1 and \"ui_comida_si\" or \"ui_comida_no\")\n            UI.setAttribute(\"com2_\" .. c, \"image\", state.comida[c] >= 2 and \"ui_comida_si\" or \"ui_comida_no\")\n            local comprados = 0\n            for i, it in ipairs(state.listas[c]) do\n                local t = TIENDAS[it.t]\n                local sfx = c .. \"_\" .. i\n                local p, tipo = precioDe(it.t)\n                local precios = plata(t.precio) .. \" / \" .. plata(t.oferta) .. \" / \" .. plata(t.liq)\n                local fondo, txt, col\n                if it.comprado then\n                    comprados = comprados + 1\n                    fondo, col = \"ui_fila_ok\", \"#FFFFFF\"\n                    txt = \"<b>\" .. t.item .. \"</b>\\n<size=12>¡Comprado en \" .. t.nombre .. \"!</size>\"\n                else\n                    if tipo == \"LIQUIDACIÓN\" then fondo, col = \"ui_fila_liq\", \"#FFFFFF\"\n                    elseif tipo == \"OFERTA\" then fondo, col = \"ui_fila_oferta\", \"#0b3d5c\"\n                    else fondo, col = \"ui_fila_normal\", \"#0b3d5c\" end\n                    txt = \"<b>\" .. t.num .. \". \" .. t.nombre .. \"</b>\\n\" .. t.item .. \"  ·  <b><size=15>\" .. plata(p) ..\n                          \"</size></b>  <size=11>(\" .. precios .. \")</size>\"\n                end\n                UI.setAttribute(\"ibg_\" .. sfx, \"image\", fondo)\n                UI.setAttribute(\"iico_\" .. sfx, \"image\", string.format(\"ui_ico%02d\", t.num))\n                UI.setValue(\"itxt_\" .. sfx, txt)\n                UI.setAttribute(\"itxt_\" .. sfx, \"color\", col)\n            end\n            UI.setAttribute(\"llegue_\" .. c, \"interactable\", comprados >= ITEMS and \"true\" or \"false\")\n            local mtxt = \"\"\n            if turno then\n                if not state.escuchado then mtxt = \"Pulsa «Altavoz» para saber qué te toca\"\n                else mtxt = state.orden or \"\" end\n            end\n            UI.setValue(\"dado_\" .. c, mtxt)\n        end\n    end\nend\n\n------------------------------------------------------------ voz del Altavoz (clips en la carpeta del juego)\nlocal DIR_VOZ = \"file:///C:/ACompraCartagena/\"\nlocal VOZ = {alarma=6.35, avanza_10=2.9, avanza_11=2.9, avanza_12=2.9, avanza_2=2.87, avanza_3=2.98, avanza_4=3.06, avanza_5=3.0, avanza_6=2.93, avanza_7=2.98, avanza_8=2.82, avanza_9=2.9, banos=4.13, bienvenida=7.11, cajero=4.96, cajero_poco=5.33, campana=1.2, cine=8.59, comida=5.8, compra_agotado=4.15, compra_fila=5.43, compra_ok=3.87, compra_sistema=5.56, compra_sorpresa=5.12, gana_azul=5.49, gana_blanco=5.56, gana_rojo=5.46, gana_verde=5.49, heladeria=5.12, jugueteria=5.25, liq_01=5.69, liq_02=5.8, liq_03=5.59, liq_04=5.49, liq_05=5.41, liq_06=5.67, liq_07=5.25, liq_08=5.25, liq_09=5.49, liq_10=4.75, liq_11=5.3, liq_12=5.12, liq_13=5.17, liq_14=5.72, liq_15=5.12, liq_16=5.17, liq_17=5.25, liq_18=5.56, lista_azul=7.24, lista_blanco=7.34, lista_rojo=7.24, lista_verde=7.24, mueve_amigo=5.98, oferta_01=6.4, oferta_02=6.5, oferta_03=6.3, oferta_04=6.22, oferta_05=6.14, oferta_06=6.37, oferta_07=5.96, oferta_08=5.96, oferta_09=6.19, oferta_10=5.43, oferta_11=6.01, oferta_12=5.85, oferta_13=5.9, oferta_14=6.43, oferta_15=5.83, oferta_16=5.88, oferta_17=5.93, oferta_18=6.27, todos_cajero=4.28, turno_azul=2.01, turno_blanco=2.12, turno_rojo=2.01, turno_verde=2.01}\nlocal CAMPANA = {bienvenida=true, gana_azul=true, gana_blanco=true, gana_rojo=true, gana_verde=true, liq_01=true, liq_02=true, liq_03=true, liq_04=true, liq_05=true, liq_06=true, liq_07=true, liq_08=true, liq_09=true, liq_10=true, liq_11=true, liq_12=true, liq_13=true, liq_14=true, liq_15=true, liq_16=true, liq_17=true, liq_18=true, lista_azul=true, lista_blanco=true, lista_rojo=true, lista_verde=true, oferta_01=true, oferta_02=true, oferta_03=true, oferta_04=true, oferta_05=true, oferta_06=true, oferta_07=true, oferta_08=true, oferta_09=true, oferta_10=true, oferta_11=true, oferta_12=true, oferta_13=true, oferta_14=true, oferta_15=true, oferta_16=true, oferta_17=true, oferta_18=true, todos_cajero=true, turno_azul=true, turno_blanco=true, turno_rojo=true, turno_verde=true}\nlocal COLVOZ = {White=\"blanco\", Red=\"rojo\", Blue=\"azul\", Green=\"verde\"}\nlocal vozOn = true\nlocal colaVoz, hablando = {}, false\nlocal vozAvisado = false\nlocal function avisoVoz(txt)\n    if vozAvisado then return end\n    vozAvisado = true\n    for _, pl in ipairs(Player.getPlayers()) do\n        if pl.host then pl.print(\"[ffd23f]Voz del Altavoz:[-] \" .. txt, {1, 0.8, 0.4}) end\n    end\nend\nlocal function estadoMusica()\n    local st, ld = \"?\", \"?\"\n    pcall(function() st = tostring(MusicPlayer.player_status) end)\n    pcall(function() ld = tostring(MusicPlayer.loaded) end)\n    return st, ld\nend\nlocal function siguienteVoz()\n    if #colaVoz == 0 then hablando = false; return end\n    local nm = table.remove(colaVoz, 1)\n    local d = VOZ[nm]\n    if not d then return siguienteVoz() end\n    hablando = true\n    local url = DIR_VOZ .. \"voz_\" .. nm .. \".mp3\"\n    pcall(function()\n        MusicPlayer.repeat_track = false\n        MusicPlayer.shuffle = false\n        MusicPlayer.setCurrentAudioclip({url = url, title = \"Altavoz del Bahía Popa\"})\n    end)\n    -- esperar a que TTS cargue el clip, darle play y pasar al siguiente cuando termine (sirve para cualquier duración)\n    Wait.condition(function()\n        pcall(function() MusicPlayer.play() end)\n        Wait.time(function()\n            Wait.condition(siguienteVoz, function()\n                local ok, st = pcall(function() return MusicPlayer.player_status end)\n                return (not ok) or st ~= \"Play\"\n            end, math.max(6, d * 3 + 4), siguienteVoz)\n        end, 0.6)\n    end, function()\n        local ok, l = pcall(function() return MusicPlayer.loaded end)\n        return ok and l == true\n    end, 8, function()\n        local st, ld = estadoMusica()\n        avisoVoz(\"no pude cargar \" .. url .. \" (estado: \" .. st .. \", cargado: \" .. ld .. \"). Revisa que el archivo esté en C:\\\\ACompraCartagena.\")\n        siguienteVoz()\n    end)\nend\nlocal function decir(...)\n    if not vozOn then return end\n    for _, nm in ipairs({...}) do\n        if CAMPANA[nm] then table.insert(colaVoz, \"campana\") end\n        table.insert(colaVoz, nm)\n    end\n    if not hablando then siguienteVoz() end\nend\nfunction toggleVoz(player)\n    vozOn = not vozOn\n    if not vozOn then colaVoz = {}; pcall(function() MusicPlayer.pause() end) end\n    UI.setValue(\"btnVoz\", vozOn and \"Voz: sí\" or \"Voz: no\")\nend\nlocal ultimoCartel = nil\n\n------------------------------------------------------------ carteles de oferta / liquidación\nlocal function libres(excl)\n    local l = {}\n    for t = 1, #TIENDAS do\n        local usado = (t == state.liquidacion)\n        for _, x in ipairs(state.ofertas) do if x == t then usado = true end end\n        if not usado and t ~= excl then table.insert(l, t) end\n    end\n    return l\nend\n\nlocal function moverCartel(inicial)\n    local l = libres()\n    local t = l[math.random(#l)]\n    if inicial or math.random() < 0.5 then\n        local i = math.random(2)\n        state.ofertas[i] = t\n        if not inicial then anunciar(\"¡Cambio de ofertas! Ahora \" .. tn(t) .. \" tiene precios de OFERTA.\"); ultimoCartel = string.format(\"oferta_%02d\", t) end\n    else\n        state.liquidacion = t\n        anunciar(\"¡Atención! \" .. tn(t) .. \" entró en LIQUIDACIÓN.\")\n        ultimoCartel = string.format(\"liq_%02d\", t)\n    end\nend\n\n------------------------------------------------------------ partida\nfunction nuevaPartida(player)\n    if not (player.host or player.admin) then avisar(player.color, \"Solo el anfitrión puede empezar una partida.\"); return end\n    local jugadores = {}\n    for _, c in ipairs(COLORES) do if Player[c].seated then table.insert(jugadores, c) end end\n    if #jugadores < 1 then avisar(player.color, \"Siéntense en Blanco, Rojo, Azul o Verde y vuelve a intentar.\"); return end\n    state = {activo = true, jugadores = jugadores, turno = 1, escuchado = false, accion = false, orden = \"\",\n             primerTurno = {}, ganador = nil, anuncio = \"\", ofertas = {}, liquidacion = nil,\n             listas = {}, plata = {}, comida = {}, atmSeguidos = {}, atmEsteTurno = {}}\n    for k, c in ipairs(jugadores) do\n        local idx = {}\n        for i = 1, #TIENDAS do idx[i] = i end\n        for i = #idx, 2, -1 do local j = math.random(i); idx[i], idx[j] = idx[j], idx[i] end\n        local lista = {}\n        for i = 1, ITEMS do table.insert(lista, {t = idx[i], comprado = false}) end\n        table.sort(lista, function(a, b) return a.t < b.t end)\n        state.listas[c] = lista\n        state.plata[c] = DINERO_INICIAL\n        state.comida[c] = 0\n        state.atmSeguidos[c] = 0\n        state.primerTurno[c] = true\n        local p = getObjectFromGUID(PEONES[c])\n        if p then p.setPositionSmooth(posicionP(k), false, true) end\n    end\n    -- dos ofertas y una liquidación para empezar\n    local l = libres(); local a = table.remove(l, math.random(#l))\n    l = libres(a); local b = table.remove(l, math.random(#l))\n    state.ofertas = {a, b}\n    l = libres(); state.liquidacion = l[math.random(#l)]\n    state.turno = math.random(#jugadores)\n    anunciar(\"¡Bienvenidos al Centro Comercial Bahía Popa! Ofertas en \" .. TIENDAS[a].nombre .. \" y \" ..\n             TIENDAS[b].nombre .. \"; liquidación en \" .. TIENDAS[state.liquidacion].nombre ..\n             \". Arranca \" .. nom(actual()) .. \".\")\n    decir(\"bienvenida\", \"turno_\" .. COLVOZ[actual()])\n    Wait.time(function() for _, c in ipairs(state.jugadores) do resaltarPeon(c) end end, 1.5)\n    refrescarTodo()\nend\n\nlocal function puede(player, necesitaEscuchar)\n    if not state or not state.activo then avisar(player.color, \"No hay partida en curso. El anfitrión pulsa «Nueva partida».\"); return false end\n    if state.ganador then avisar(player.color, \"La partida terminó. Ganó \" .. nom(state.ganador) .. \".\"); return false end\n    if player.color ~= actual() then avisar(player.color, \"Espera tu turno: ahora juega \" .. nom(actual()) .. \".\"); return false end\n    if necesitaEscuchar and not state.escuchado then avisar(player.color, \"Primero pulsa «Altavoz» y muévete.\"); return false end\n    return true\nend\n\nlocal function otroJugador(c)\n    local o = {}\n    for _, x in ipairs(state.jugadores) do if x ~= c then table.insert(o, x) end end\n    return o\nend\n\n------------------------------------------------------------ altavoz: qué te toca\nfunction altavoz(player)\n    if not puede(player, false) then return end\n    local c = player.color\n    if state.escuchado then avisar(c, \"Ya escuchaste el altavoz: \" .. (state.orden or \"\")); return end\n    state.escuchado = true\n\n    -- a veces cambian los carteles antes de la orden\n    ultimoCartel = nil\n    if not state.primerTurno[c] and math.random() < 0.2 then moverCartel(false) end\n    local clip = nil\n\n    local n = math.random(2, 9)\n    local otros = otroJugador(c)\n    local amigo = (#otros > 0) and nom(otros[math.random(#otros)]) or nil\n    local r = state.primerTurno[c] and 1 or math.random(100)\n    state.primerTurno[c] = false\n\n    if r <= 68 then\n        state.orden = \"Avanza hasta \" .. n .. \" casillas.\"\n        clip = \"avanza_\" .. n\n        state.pasos = n\n    elseif r <= 73 then\n        state.orden = \"Ve directo a los baños (casilla WC, piso 1).\"\n        clip = \"banos\"\n    elseif r <= 78 and #otros > 0 then\n        clip = \"cine\"\n        state.orden = \"Vas al cine con un amigo: lleva tu peón y el de otro jugador a \" .. TIENDAS[T_CINE].nombre ..\n                      \". Cada uno gana una ficha de comida.\"\n        state.comida[c] = math.min(MAX_COMIDA, state.comida[c] + 1)\n        state.pendienteCine = true\n    elseif r <= 84 and #otros > 0 then\n        state.orden = \"Avanza hasta \" .. n .. \" casillas y luego pon el peón de otro jugador en cualquier casilla del mall.\"\n        clip = \"mueve_amigo\"\n        state.pasos = n\n    elseif r <= 88 and #otros > 0 then\n        state.orden = \"Avanza hasta \" .. n .. \" casillas y manda a otro jugador a \" .. TIENDAS[T_JUGUETES].nombre .. \".\"\n        clip = \"jugueteria\"\n        state.pasos = n\n    elseif r <= 92 and #otros > 0 then\n        clip = \"heladeria\"\n        state.orden = \"Avanza hasta \" .. n .. \" casillas y manda a otro jugador a \" .. TIENDAS[T_HELADO].nombre ..\n                      \". Ese jugador puede pulsar «Tomar comida» en su próximo turno.\"\n        state.pasos = n\n    elseif r <= 96 then\n        state.orden = \"¡Sonó la alarma de seguridad! Quédate quieto mientras te quitan la etiqueta.\"\n        clip = \"alarma\"\n    else\n        local monto = ATM_MONTOS[math.random(#ATM_MONTOS)]\n        state.orden = \"¡Todos al cajero del piso 2! Muevan sus peones a la casilla $. Cada jugador recibe \" .. plata(monto) .. \".\"\n        clip = \"todos_cajero\"\n        for _, x in ipairs(state.jugadores) do state.plata[x] = state.plata[x] + monto end\n        state.accion = true\n    end\n    if state.pasos and state.comida[c] > 0 then\n        state.orden = state.orden .. \"  (Puedes usar una ficha de comida para +3)\"\n    end\n    anunciar(nom(c) .. \": \" .. state.orden)\n    if ultimoCartel then decir(ultimoCartel, clip) else decir(clip) end\n    refrescarTodo()\nend\n\nfunction usarComida(player)\n    if not puede(player, true) then return end\n    local c = player.color\n    if not state.pasos then avisar(c, \"La comida solo sirve cuando el altavoz te dice que avances casillas.\"); return end\n    if state.usoComida then avisar(c, \"Ya usaste comida en este turno.\"); return end\n    if state.comida[c] <= 0 then avisar(c, \"No tienes fichas de comida.\"); return end\n    state.comida[c] = state.comida[c] - 1\n    state.usoComida = true\n    state.pasos = state.pasos + 3\n    state.orden = \"Avanza hasta \" .. state.pasos .. \" casillas (con comida).\"\n    broadcastToAll(nom(c) .. \" se comió algo y ahora puede avanzar hasta \" .. state.pasos .. \".\", rgb(c))\n    decir(\"comida\")\n    refrescarTodo()\nend\n\nfunction tomarComida(player)\n    if not puede(player, true) then return end\n    local c = player.color\n    if state.accion then avisar(c, \"Ya hiciste tu acción de este turno. Pulsa «Terminar turno».\"); return end\n    if state.comida[c] >= MAX_COMIDA then avisar(c, \"Ya tienes el máximo de \" .. MAX_COMIDA .. \" fichas de comida.\"); return end\n    state.comida[c] = state.comida[c] + 1\n    state.accion = true\n    broadcastToAll(nom(c) .. \" tomó una ficha de comida (\" .. state.comida[c] .. \"/\" .. MAX_COMIDA .. \").\", rgb(c))\n    refrescarTodo()\nend\n\n------------------------------------------------------------ compras y cajero\nlocal FALLAS = {\n    \"Se acabaron las existencias. Intenta de nuevo más tarde.\",\n    \"¡Uy, qué fila tan larga! Mejor vuelve después.\",\n    \"Se cayó el sistema de la caja. Intenta otro turno.\",\n}\n\nfunction comprar(player, value, id)\n    local c, i = string.match(id, \"item_(%a+)_(%d+)\")\n    i = tonumber(i)\n    if player.color ~= c then return end\n    if not puede(player, true) then return end\n    if state.accion then avisar(c, \"Ya hiciste tu acción de este turno. Pulsa «Terminar turno».\"); return end\n    local it = state.listas[c][i]\n    if it.comprado then return end\n    local t = TIENDAS[it.t]\n    local p, tipo = precioDe(it.t)\n    if state.plata[c] < p then avisar(c, \"No te alcanza (\" .. plata(state.plata[c]) .. \"). Ve al cajero del piso 2.\"); return end\n    state.accion = true\n    local r = math.random(100)\n    if r <= 20 then\n        local kf = math.random(#FALLAS)\n        anunciar(nom(c) .. \" en \" .. t.nombre .. \": \" .. FALLAS[kf])\n        decir(({\"compra_agotado\", \"compra_fila\", \"compra_sistema\"})[kf])\n    else\n        if r <= 35 then\n            p, tipo = t.liq, \"LIQUIDACIÓN\"\n            anunciar(\"¡Sorpresa en la caja! A \" .. nom(c) .. \" le cobran precio de liquidación en \" .. t.nombre .. \".\")\n        end\n        state.plata[c] = state.plata[c] - p\n        it.comprado = true\n        broadcastToAll(nom(c) .. \" compró \" .. t.item .. \" en \" .. t.nombre .. \" por \" .. plata(p) ..\n                       (tipo ~= \"normal\" and (\" (\" .. tipo .. \")\") or \"\") .. \".\", rgb(c))\n        local n = 0\n        for _, x in ipairs(state.listas[c]) do if x.comprado then n = n + 1 end end\n        decir(tipo == \"LIQUIDACIÓN\" and r <= 35 and \"compra_sorpresa\" or \"compra_ok\")\n        if n >= ITEMS then anunciar(\"¡\" .. nom(c) .. \" ya tiene sus \" .. ITEMS .. \" compras! Ahora a correr para el Parqueadero.\"); decir(\"lista_\" .. COLVOZ[c]) end\n    end\n    refrescarTodo()\nend\n\nfunction cajero(player)\n    if not puede(player, true) then return end\n    local c = player.color\n    if state.accion then avisar(c, \"Ya hiciste tu acción de este turno. Pulsa «Terminar turno».\"); return end\n    state.accion = true\n    state.atmEsteTurno[c] = true\n    state.atmSeguidos[c] = state.atmSeguidos[c] + 1\n    local monto = (state.atmSeguidos[c] > 2) and 20 or ATM_MONTOS[math.random(#ATM_MONTOS)]\n    state.plata[c] = state.plata[c] + monto\n    local extra = (state.atmSeguidos[c] > 2) and \" (llevas varios turnos pegado al cajero: solo $20)\" or \"\"\n    broadcastToAll(nom(c) .. \" sacó \" .. plata(monto) .. \" del cajero\" .. extra .. \".\", rgb(c))\n    decir(state.atmSeguidos[c] > 2 and \"cajero_poco\" or \"cajero\")\n    refrescarTodo()\nend\n\nfunction llegue(player)\n    if not puede(player, true) then return end\n    local c = player.color\n    local n = 0\n    for _, x in ipairs(state.listas[c]) do if x.comprado then n = n + 1 end end\n    if n < ITEMS then avisar(c, \"Todavía te faltan compras.\"); return end\n    state.ganador = c\n    anunciar(\"¡\" .. nom(c) .. \" llegó al parqueadero con todas sus compras y GANA! ¡Qué nota, mi llave!\")\n    decir(\"gana_\" .. COLVOZ[c])\n    refrescarTodo()\nend\n\nfunction terminarTurno(player)\n    if not state or not state.activo or state.ganador then return end\n    local c = actual()\n    if player.color ~= c and not player.host then\n        avisar(player.color, \"Solo \" .. nom(c) .. \" (o el anfitrión) puede terminar este turno.\"); return\n    end\n    if not state.atmEsteTurno[c] then state.atmSeguidos[c] = 0 end\n    state.atmEsteTurno[c] = false\n    state.turno = state.turno % #state.jugadores + 1\n    state.escuchado, state.accion, state.orden = false, false, \"\"\n    state.pasos, state.usoComida, state.pendienteCine = nil, nil, nil\n    broadcastToAll(\"Turno de \" .. nom(actual()) .. \".\", rgb(actual()))\n    decir(\"turno_\" .. COLVOZ[actual()])\n    resaltarPeon(actual())\n    refrescarTodo()\nend\n\n-- dar comida a otro jugador (cine o heladería): lo hace el jugador de turno\nfunction darComida(player)\n    if not puede(player, true) then return end\n    avisar(player.color, \"Escribe en el chat:  !comida rojo  (o azul, verde, blanco) para darle una ficha a ese jugador.\")\nend\n\nfunction onChat(msg, player)\n    local m = string.lower(msg)\n    if m == \"!voz\" then\n        vozAvisado = false\n        decir(\"bienvenida\")\n        Wait.time(function()\n            local st, ld = estadoMusica()\n            player.print(\"Prueba de voz: estado del reproductor = \" .. st .. \", cargado = \" .. ld, {0.8, 0.9, 1})\n        end, 4)\n        return false\n    end\n    local quien = string.match(m, \"^!comida%s+(%a+)\")\n    if not quien or not state or player.color ~= actual() then return true end\n    local mapa = {blanco=\"White\", rojo=\"Red\", azul=\"Blue\", verde=\"Green\"}\n    local c = mapa[quien]\n    if c and state.comida[c] then\n        state.comida[c] = math.min(MAX_COMIDA, state.comida[c] + 1)\n        broadcastToAll(nom(c) .. \" recibió una ficha de comida (\" .. state.comida[c] .. \"/\" .. MAX_COMIDA .. \").\", rgb(c))\n        refrescarTodo()\n    end\n    return false\nend\n\nfunction toggleAltavoz()\n    local a = UI.getAttribute(\"cuerpoAltavoz\", \"active\")\n    local abierto = not (a == \"false\" or a == \"False\")\n    UI.setAttribute(\"cuerpoAltavoz\", \"active\", abierto and \"false\" or \"true\")\n    UI.setAttribute(\"altavoz\", \"height\", abierto and \"80\" or \"300\")\nend\n\nfunction toggleReglas()\n    local a = UI.getAttribute(\"reglas\", \"active\")\n    UI.setAttribute(\"reglas\", \"active\", (a == \"true\" or a == \"True\") and \"false\" or \"true\")\nend\nfunction cerrarReglas() UI.setAttribute(\"reglas\", \"active\", \"false\") end\n\nfunction toggleMini(player, value, id)\n    local c = string.match(id, \"mini_(%a+)\")\n    if player.color ~= c then return end\n    local a = UI.getAttribute(\"cuerpo_\" .. c, \"active\")\n    local abierto = not (a == \"false\" or a == \"False\")\n    UI.setAttribute(\"cuerpo_\" .. c, \"active\", abierto and \"false\" or \"true\")\n    UI.setAttribute(\"panel_\" .. c, \"height\", abierto and \"92\" or \"790\")\nend\n\n------------------------------------------------------------ ciclo de vida\nfunction onLoad(saved)\n    pcall(function() math.randomseed(os.time()) end)\n    if saved and saved ~= \"\" then state = JSON.decode(saved) end\n    ajustarTablero()\n    Wait.frames(function() if state then refrescarTodo() end end, 30)\nend\n\nfunction onSave()\n    if state then return JSON.encode(state) end\n    return \"\"\nend\n",
+ "LuaScriptState": "",
+ "XmlUI": "<Defaults><Text color=\"#FFFFFF\" fontSize=\"16\" alignment=\"MiddleLeft\"/><Button fontSize=\"15\" color=\"#FFFFFF\" textColor=\"#000000\"/></Defaults>\n<Panel id=\"altavoz\" rectAlignment=\"MiddleLeft\" offsetXY=\"70 40\" width=\"340\" height=\"300\" image=\"ui_altavoz_fondo\" color=\"#FFFFFF\" allowDragging=\"true\" returnToOriginalPositionWhenReleased=\"false\">\n <VerticalLayout padding=\"10 10 10 14\" spacing=\"5\" childForceExpandHeight=\"false\">\n  <Panel preferredHeight=\"55\" image=\"ui_altavoz_cab\" color=\"#FFFFFF\">\n   <Button id=\"miniAltavoz\" onClick=\"toggleAltavoz\" rectAlignment=\"MiddleRight\" width=\"34\" height=\"34\" offsetXY=\"-10 4\" image=\"ui_btn_mini\" color=\"#FFFFFF\"></Button>\n  </Panel>\n  <VerticalLayout id=\"cuerpoAltavoz\" preferredHeight=\"215\" spacing=\"5\" childForceExpandHeight=\"false\">\n   <Text id=\"anuncio\" preferredHeight=\"86\" fontSize=\"14\" fontStyle=\"Bold\" color=\"#FFFFFF\" outline=\"#062033\" outlineSize=\"1 -1\" alignment=\"UpperLeft\">Siéntense en un color y el anfitrión pulsa «Nueva partida».</Text>\n   <Text id=\"estado\" preferredHeight=\"54\" fontSize=\"12\" color=\"#ffd23f\" alignment=\"UpperLeft\"></Text>\n   <HorizontalLayout preferredHeight=\"34\" spacing=\"6\">\n    <Button onClick=\"nuevaPartida\" image=\"ui_btn_amarillo\" color=\"#FFFFFF\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"13\">Nueva partida</Button>\n    <Button onClick=\"toggleReglas\" image=\"ui_btn_blanco\" color=\"#FFFFFF\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"13\">Reglas</Button>\n   </HorizontalLayout>\n   <HorizontalLayout preferredHeight=\"30\" spacing=\"6\">\n    <Button id=\"btnAnim\" onClick=\"toggleAnim\" image=\"ui_btn_azul\" color=\"#FFFFFF\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"11\">Animaciones: fluidas</Button>\n    <Button id=\"btnVoz\" onClick=\"toggleVoz\" image=\"ui_btn_verde\" color=\"#FFFFFF\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"11\">Voz: sí</Button>\n   </HorizontalLayout>\n  </VerticalLayout>\n </VerticalLayout>\n</Panel>\n<Panel id=\"panel_White\" visibility=\"White\" active=\"false\" rectAlignment=\"MiddleRight\" offsetXY=\"-10 -20\" width=\"420\" height=\"790\" image=\"ui_panel\" color=\"#FFFFFF\" allowDragging=\"true\" returnToOriginalPositionWhenReleased=\"false\">\n <VerticalLayout padding=\"10 10 10 12\" spacing=\"6\" childForceExpandHeight=\"false\">\n  <Panel preferredHeight=\"65\" image=\"ui_cabecera\" color=\"#FFFFFF\">\n   <Button id=\"mini_White\" onClick=\"toggleMini\" rectAlignment=\"MiddleRight\" width=\"36\" height=\"36\" offsetXY=\"-12 4\" image=\"ui_btn_mini\" color=\"#FFFFFF\"></Button>\n  </Panel>\n  <VerticalLayout id=\"cuerpo_White\" preferredHeight=\"694\" spacing=\"6\" childForceExpandHeight=\"false\">\n   <HorizontalLayout preferredHeight=\"30\" spacing=\"8\" childForceExpandWidth=\"false\" padding=\"6 0 0 0\">\n    <Image image=\"ui_ficha\" color=\"#f1f1f1\" preferredWidth=\"26\" preferredHeight=\"26\"/>\n    <Text id=\"titulo_White\" preferredWidth=\"350\" fontSize=\"19\" fontStyle=\"Bold\" color=\"#FFFFFF\" outline=\"#0b3d5c\" outlineSize=\"2 -2\" alignment=\"MiddleLeft\">Blanco</Text>\n   </HorizontalLayout>\n   <Panel preferredHeight=\"52\" color=\"#00000055\">\n    <Image image=\"ui_plata\" rectAlignment=\"MiddleLeft\" width=\"48\" height=\"48\" offsetXY=\"8 0\"/>\n    <Text id=\"plata_White\" rectAlignment=\"MiddleLeft\" width=\"160\" height=\"50\" offsetXY=\"62 0\" fontSize=\"32\" fontStyle=\"Bold\" color=\"#ffd23f\" outline=\"#0b3d5c\" outlineSize=\"2 -2\" alignment=\"MiddleLeft\">$150</Text>\n    <Text rectAlignment=\"MiddleRight\" width=\"80\" height=\"40\" offsetXY=\"-96 0\" fontSize=\"13\" fontStyle=\"Bold\" color=\"#9fd8ff\" alignment=\"MiddleRight\">Comida</Text>\n    <Image id=\"com1_White\" image=\"ui_comida_no\" rectAlignment=\"MiddleRight\" width=\"40\" height=\"40\" offsetXY=\"-50 0\" preserveAspect=\"true\"/>\n    <Image id=\"com2_White\" image=\"ui_comida_no\" rectAlignment=\"MiddleRight\" width=\"40\" height=\"40\" offsetXY=\"-8 0\" preserveAspect=\"true\"/>\n   </Panel>\n   <Panel id=\"ibg_White_1\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_White_1\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_White_1\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_White_1\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_White_2\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_White_2\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_White_2\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_White_2\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_White_3\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_White_3\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_White_3\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_White_3\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_White_4\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_White_4\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_White_4\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_White_4\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_White_5\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_White_5\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_White_5\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_White_5\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_White_6\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_White_6\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_White_6\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_White_6\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel preferredHeight=\"60\" image=\"ui_globo\" color=\"#FFFFFF\">\n    <Text id=\"dado_White\" rectAlignment=\"MiddleLeft\" width=\"350\" height=\"54\" offsetXY=\"30 2\" fontSize=\"14\" fontStyle=\"Bold\" color=\"#0b3d5c\" alignment=\"MiddleLeft\"></Text>\n   </Panel>\n   <HorizontalLayout preferredHeight=\"46\" spacing=\"8\">\n    <Button  onClick=\"altavoz\" image=\"ui_btn_amarillo\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Altavoz</Button>\n    <Button  onClick=\"usarComida\" image=\"ui_btn_naranja\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Usar comida (+3)</Button>\n   </HorizontalLayout>\n   <HorizontalLayout preferredHeight=\"46\" spacing=\"8\">\n    <Button  onClick=\"cajero\" image=\"ui_btn_verde\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Cajero ($)</Button>\n    <Button  onClick=\"tomarComida\" image=\"ui_btn_rosado\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Tomar comida</Button>\n   </HorizontalLayout>\n   <HorizontalLayout preferredHeight=\"46\" spacing=\"8\">\n    <Button  onClick=\"terminarTurno\" image=\"ui_btn_blanco\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Terminar turno</Button>\n    <Button id=\"llegue_White\" interactable=\"false\" onClick=\"llegue\" image=\"ui_btn_azul\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">¡Llegué a la P!</Button>\n   </HorizontalLayout>\n  </VerticalLayout>\n </VerticalLayout>\n</Panel>\n<Panel id=\"panel_Red\" visibility=\"Red\" active=\"false\" rectAlignment=\"MiddleRight\" offsetXY=\"-10 -20\" width=\"420\" height=\"790\" image=\"ui_panel\" color=\"#FFFFFF\" allowDragging=\"true\" returnToOriginalPositionWhenReleased=\"false\">\n <VerticalLayout padding=\"10 10 10 12\" spacing=\"6\" childForceExpandHeight=\"false\">\n  <Panel preferredHeight=\"65\" image=\"ui_cabecera\" color=\"#FFFFFF\">\n   <Button id=\"mini_Red\" onClick=\"toggleMini\" rectAlignment=\"MiddleRight\" width=\"36\" height=\"36\" offsetXY=\"-12 4\" image=\"ui_btn_mini\" color=\"#FFFFFF\"></Button>\n  </Panel>\n  <VerticalLayout id=\"cuerpo_Red\" preferredHeight=\"694\" spacing=\"6\" childForceExpandHeight=\"false\">\n   <HorizontalLayout preferredHeight=\"30\" spacing=\"8\" childForceExpandWidth=\"false\" padding=\"6 0 0 0\">\n    <Image image=\"ui_ficha\" color=\"#e63946\" preferredWidth=\"26\" preferredHeight=\"26\"/>\n    <Text id=\"titulo_Red\" preferredWidth=\"350\" fontSize=\"19\" fontStyle=\"Bold\" color=\"#FFFFFF\" outline=\"#0b3d5c\" outlineSize=\"2 -2\" alignment=\"MiddleLeft\">Rojo</Text>\n   </HorizontalLayout>\n   <Panel preferredHeight=\"52\" color=\"#00000055\">\n    <Image image=\"ui_plata\" rectAlignment=\"MiddleLeft\" width=\"48\" height=\"48\" offsetXY=\"8 0\"/>\n    <Text id=\"plata_Red\" rectAlignment=\"MiddleLeft\" width=\"160\" height=\"50\" offsetXY=\"62 0\" fontSize=\"32\" fontStyle=\"Bold\" color=\"#ffd23f\" outline=\"#0b3d5c\" outlineSize=\"2 -2\" alignment=\"MiddleLeft\">$150</Text>\n    <Text rectAlignment=\"MiddleRight\" width=\"80\" height=\"40\" offsetXY=\"-96 0\" fontSize=\"13\" fontStyle=\"Bold\" color=\"#9fd8ff\" alignment=\"MiddleRight\">Comida</Text>\n    <Image id=\"com1_Red\" image=\"ui_comida_no\" rectAlignment=\"MiddleRight\" width=\"40\" height=\"40\" offsetXY=\"-50 0\" preserveAspect=\"true\"/>\n    <Image id=\"com2_Red\" image=\"ui_comida_no\" rectAlignment=\"MiddleRight\" width=\"40\" height=\"40\" offsetXY=\"-8 0\" preserveAspect=\"true\"/>\n   </Panel>\n   <Panel id=\"ibg_Red_1\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Red_1\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Red_1\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Red_1\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Red_2\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Red_2\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Red_2\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Red_2\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Red_3\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Red_3\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Red_3\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Red_3\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Red_4\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Red_4\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Red_4\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Red_4\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Red_5\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Red_5\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Red_5\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Red_5\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Red_6\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Red_6\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Red_6\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Red_6\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel preferredHeight=\"60\" image=\"ui_globo\" color=\"#FFFFFF\">\n    <Text id=\"dado_Red\" rectAlignment=\"MiddleLeft\" width=\"350\" height=\"54\" offsetXY=\"30 2\" fontSize=\"14\" fontStyle=\"Bold\" color=\"#0b3d5c\" alignment=\"MiddleLeft\"></Text>\n   </Panel>\n   <HorizontalLayout preferredHeight=\"46\" spacing=\"8\">\n    <Button  onClick=\"altavoz\" image=\"ui_btn_amarillo\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Altavoz</Button>\n    <Button  onClick=\"usarComida\" image=\"ui_btn_naranja\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Usar comida (+3)</Button>\n   </HorizontalLayout>\n   <HorizontalLayout preferredHeight=\"46\" spacing=\"8\">\n    <Button  onClick=\"cajero\" image=\"ui_btn_verde\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Cajero ($)</Button>\n    <Button  onClick=\"tomarComida\" image=\"ui_btn_rosado\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Tomar comida</Button>\n   </HorizontalLayout>\n   <HorizontalLayout preferredHeight=\"46\" spacing=\"8\">\n    <Button  onClick=\"terminarTurno\" image=\"ui_btn_blanco\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Terminar turno</Button>\n    <Button id=\"llegue_Red\" interactable=\"false\" onClick=\"llegue\" image=\"ui_btn_azul\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">¡Llegué a la P!</Button>\n   </HorizontalLayout>\n  </VerticalLayout>\n </VerticalLayout>\n</Panel>\n<Panel id=\"panel_Blue\" visibility=\"Blue\" active=\"false\" rectAlignment=\"MiddleRight\" offsetXY=\"-10 -20\" width=\"420\" height=\"790\" image=\"ui_panel\" color=\"#FFFFFF\" allowDragging=\"true\" returnToOriginalPositionWhenReleased=\"false\">\n <VerticalLayout padding=\"10 10 10 12\" spacing=\"6\" childForceExpandHeight=\"false\">\n  <Panel preferredHeight=\"65\" image=\"ui_cabecera\" color=\"#FFFFFF\">\n   <Button id=\"mini_Blue\" onClick=\"toggleMini\" rectAlignment=\"MiddleRight\" width=\"36\" height=\"36\" offsetXY=\"-12 4\" image=\"ui_btn_mini\" color=\"#FFFFFF\"></Button>\n  </Panel>\n  <VerticalLayout id=\"cuerpo_Blue\" preferredHeight=\"694\" spacing=\"6\" childForceExpandHeight=\"false\">\n   <HorizontalLayout preferredHeight=\"30\" spacing=\"8\" childForceExpandWidth=\"false\" padding=\"6 0 0 0\">\n    <Image image=\"ui_ficha\" color=\"#3a86ff\" preferredWidth=\"26\" preferredHeight=\"26\"/>\n    <Text id=\"titulo_Blue\" preferredWidth=\"350\" fontSize=\"19\" fontStyle=\"Bold\" color=\"#FFFFFF\" outline=\"#0b3d5c\" outlineSize=\"2 -2\" alignment=\"MiddleLeft\">Azul</Text>\n   </HorizontalLayout>\n   <Panel preferredHeight=\"52\" color=\"#00000055\">\n    <Image image=\"ui_plata\" rectAlignment=\"MiddleLeft\" width=\"48\" height=\"48\" offsetXY=\"8 0\"/>\n    <Text id=\"plata_Blue\" rectAlignment=\"MiddleLeft\" width=\"160\" height=\"50\" offsetXY=\"62 0\" fontSize=\"32\" fontStyle=\"Bold\" color=\"#ffd23f\" outline=\"#0b3d5c\" outlineSize=\"2 -2\" alignment=\"MiddleLeft\">$150</Text>\n    <Text rectAlignment=\"MiddleRight\" width=\"80\" height=\"40\" offsetXY=\"-96 0\" fontSize=\"13\" fontStyle=\"Bold\" color=\"#9fd8ff\" alignment=\"MiddleRight\">Comida</Text>\n    <Image id=\"com1_Blue\" image=\"ui_comida_no\" rectAlignment=\"MiddleRight\" width=\"40\" height=\"40\" offsetXY=\"-50 0\" preserveAspect=\"true\"/>\n    <Image id=\"com2_Blue\" image=\"ui_comida_no\" rectAlignment=\"MiddleRight\" width=\"40\" height=\"40\" offsetXY=\"-8 0\" preserveAspect=\"true\"/>\n   </Panel>\n   <Panel id=\"ibg_Blue_1\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Blue_1\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Blue_1\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Blue_1\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Blue_2\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Blue_2\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Blue_2\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Blue_2\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Blue_3\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Blue_3\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Blue_3\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Blue_3\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Blue_4\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Blue_4\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Blue_4\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Blue_4\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Blue_5\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Blue_5\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Blue_5\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Blue_5\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Blue_6\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Blue_6\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Blue_6\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Blue_6\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel preferredHeight=\"60\" image=\"ui_globo\" color=\"#FFFFFF\">\n    <Text id=\"dado_Blue\" rectAlignment=\"MiddleLeft\" width=\"350\" height=\"54\" offsetXY=\"30 2\" fontSize=\"14\" fontStyle=\"Bold\" color=\"#0b3d5c\" alignment=\"MiddleLeft\"></Text>\n   </Panel>\n   <HorizontalLayout preferredHeight=\"46\" spacing=\"8\">\n    <Button  onClick=\"altavoz\" image=\"ui_btn_amarillo\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Altavoz</Button>\n    <Button  onClick=\"usarComida\" image=\"ui_btn_naranja\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Usar comida (+3)</Button>\n   </HorizontalLayout>\n   <HorizontalLayout preferredHeight=\"46\" spacing=\"8\">\n    <Button  onClick=\"cajero\" image=\"ui_btn_verde\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Cajero ($)</Button>\n    <Button  onClick=\"tomarComida\" image=\"ui_btn_rosado\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Tomar comida</Button>\n   </HorizontalLayout>\n   <HorizontalLayout preferredHeight=\"46\" spacing=\"8\">\n    <Button  onClick=\"terminarTurno\" image=\"ui_btn_blanco\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Terminar turno</Button>\n    <Button id=\"llegue_Blue\" interactable=\"false\" onClick=\"llegue\" image=\"ui_btn_azul\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">¡Llegué a la P!</Button>\n   </HorizontalLayout>\n  </VerticalLayout>\n </VerticalLayout>\n</Panel>\n<Panel id=\"panel_Green\" visibility=\"Green\" active=\"false\" rectAlignment=\"MiddleRight\" offsetXY=\"-10 -20\" width=\"420\" height=\"790\" image=\"ui_panel\" color=\"#FFFFFF\" allowDragging=\"true\" returnToOriginalPositionWhenReleased=\"false\">\n <VerticalLayout padding=\"10 10 10 12\" spacing=\"6\" childForceExpandHeight=\"false\">\n  <Panel preferredHeight=\"65\" image=\"ui_cabecera\" color=\"#FFFFFF\">\n   <Button id=\"mini_Green\" onClick=\"toggleMini\" rectAlignment=\"MiddleRight\" width=\"36\" height=\"36\" offsetXY=\"-12 4\" image=\"ui_btn_mini\" color=\"#FFFFFF\"></Button>\n  </Panel>\n  <VerticalLayout id=\"cuerpo_Green\" preferredHeight=\"694\" spacing=\"6\" childForceExpandHeight=\"false\">\n   <HorizontalLayout preferredHeight=\"30\" spacing=\"8\" childForceExpandWidth=\"false\" padding=\"6 0 0 0\">\n    <Image image=\"ui_ficha\" color=\"#2a9d8f\" preferredWidth=\"26\" preferredHeight=\"26\"/>\n    <Text id=\"titulo_Green\" preferredWidth=\"350\" fontSize=\"19\" fontStyle=\"Bold\" color=\"#FFFFFF\" outline=\"#0b3d5c\" outlineSize=\"2 -2\" alignment=\"MiddleLeft\">Verde</Text>\n   </HorizontalLayout>\n   <Panel preferredHeight=\"52\" color=\"#00000055\">\n    <Image image=\"ui_plata\" rectAlignment=\"MiddleLeft\" width=\"48\" height=\"48\" offsetXY=\"8 0\"/>\n    <Text id=\"plata_Green\" rectAlignment=\"MiddleLeft\" width=\"160\" height=\"50\" offsetXY=\"62 0\" fontSize=\"32\" fontStyle=\"Bold\" color=\"#ffd23f\" outline=\"#0b3d5c\" outlineSize=\"2 -2\" alignment=\"MiddleLeft\">$150</Text>\n    <Text rectAlignment=\"MiddleRight\" width=\"80\" height=\"40\" offsetXY=\"-96 0\" fontSize=\"13\" fontStyle=\"Bold\" color=\"#9fd8ff\" alignment=\"MiddleRight\">Comida</Text>\n    <Image id=\"com1_Green\" image=\"ui_comida_no\" rectAlignment=\"MiddleRight\" width=\"40\" height=\"40\" offsetXY=\"-50 0\" preserveAspect=\"true\"/>\n    <Image id=\"com2_Green\" image=\"ui_comida_no\" rectAlignment=\"MiddleRight\" width=\"40\" height=\"40\" offsetXY=\"-8 0\" preserveAspect=\"true\"/>\n   </Panel>\n   <Panel id=\"ibg_Green_1\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Green_1\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Green_1\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Green_1\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Green_2\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Green_2\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Green_2\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Green_2\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Green_3\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Green_3\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Green_3\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Green_3\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Green_4\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Green_4\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Green_4\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Green_4\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Green_5\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Green_5\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Green_5\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Green_5\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel id=\"ibg_Green_6\" preferredHeight=\"58\" image=\"ui_fila_vacia\" color=\"#FFFFFF\">\n    <Image id=\"iico_Green_6\" image=\"ui_ico01\" rectAlignment=\"MiddleLeft\" width=\"42\" height=\"42\" offsetXY=\"9 2\" preserveAspect=\"true\"/>\n    <Text id=\"itxt_Green_6\" rectAlignment=\"MiddleLeft\" width=\"300\" height=\"54\" offsetXY=\"62 2\" alignment=\"MiddleLeft\" fontSize=\"13\" color=\"#0b3d5c\"></Text>\n    <Button id=\"item_Green_6\" onClick=\"comprar\" width=\"400\" height=\"58\" color=\"#FFFFFF\" colors=\"#00000000|#FFFFFF30|#FFFFFF60|#00000000\"></Button>\n   </Panel>\n   <Panel preferredHeight=\"60\" image=\"ui_globo\" color=\"#FFFFFF\">\n    <Text id=\"dado_Green\" rectAlignment=\"MiddleLeft\" width=\"350\" height=\"54\" offsetXY=\"30 2\" fontSize=\"14\" fontStyle=\"Bold\" color=\"#0b3d5c\" alignment=\"MiddleLeft\"></Text>\n   </Panel>\n   <HorizontalLayout preferredHeight=\"46\" spacing=\"8\">\n    <Button  onClick=\"altavoz\" image=\"ui_btn_amarillo\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Altavoz</Button>\n    <Button  onClick=\"usarComida\" image=\"ui_btn_naranja\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Usar comida (+3)</Button>\n   </HorizontalLayout>\n   <HorizontalLayout preferredHeight=\"46\" spacing=\"8\">\n    <Button  onClick=\"cajero\" image=\"ui_btn_verde\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Cajero ($)</Button>\n    <Button  onClick=\"tomarComida\" image=\"ui_btn_rosado\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Tomar comida</Button>\n   </HorizontalLayout>\n   <HorizontalLayout preferredHeight=\"46\" spacing=\"8\">\n    <Button  onClick=\"terminarTurno\" image=\"ui_btn_blanco\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">Terminar turno</Button>\n    <Button id=\"llegue_Green\" interactable=\"false\" onClick=\"llegue\" image=\"ui_btn_azul\" color=\"#FFFFFF\" colors=\"#FFFFFF|#FFF6D0|#E0E0E0|#9E9E9E\" textColor=\"#0b3d5c\" fontStyle=\"Bold\" fontSize=\"14\">¡Llegué a la P!</Button>\n   </HorizontalLayout>\n  </VerticalLayout>\n </VerticalLayout>\n</Panel>\n<Panel id=\"reglas\" active=\"false\" rectAlignment=\"MiddleCenter\" width=\"760\" height=\"660\" color=\"#0b3d5cf5\">\n <VerticalLayout padding=\"16 16 12 12\" spacing=\"8\" childForceExpandHeight=\"false\">\n  <VerticalScrollView preferredHeight=\"580\" color=\"#00000000\" scrollSensitivity=\"30\">\n   <VerticalLayout height=\"1900\" padding=\"4 14 4 4\">\n    <Text fontSize=\"16\" alignment=\"UpperLeft\">¡A COMPRAR, CARTAGENA!  -  Reglas (2 a 4 jugadores)\n\nOBJETIVO\nComprar 6 artículos de tu lista y ser el primero en volver al Parqueadero (P).\n\nPREPARACIÓN\n1. Siéntense en Blanco, Rojo, Azul o Verde. El anfitrión pulsa «Nueva partida».\n2. Cada uno recibe $150 y una lista secreta de 6 artículos (la ves en tu panel, a la derecha).\n   Cada artículo tiene tres precios: normal / oferta / liquidación.\n3. Los peones arrancan en el Parqueadero. Al empezar, el Altavoz pone 2 tiendas en OFERTA\n   y 1 en LIQUIDACIÓN (se ven arriba, en la barra del Altavoz). Durante la partida van cambiando.\n\nTU TURNO\n1. Pulsa «Altavoz». Te dirá una de dos cosas:\n   - Avanza HASTA cierto número de casillas, o\n   - Ve a un lugar específico (y a veces mueve también a otro jugador).\n2. Mueve tu peón. Puedes ir en cualquier dirección por el pasillo, pasar por casillas ocupadas\n   y compartirlas. A las tiendas solo se entra por su casilla de entrada (la del número).\n3. Haz UNA acción si estás en el lugar correcto:\n   - Comprar: pulsa el artículo en tu lista estando en la entrada de esa tienda.\n   - Cajero: en la casilla $ del piso 2.\n   - Tomar comida: en Arepa'e Huevo Express (2), Cinema Murallas (15) o Heladería El Muelle (16).\n4. Pulsa «Terminar turno».\nEn tu primer turno el Altavoz siempre te dice que avances casillas.\n\nESCALERAS ELÉCTRICAS\nE1 y E2 conectan los dos pisos. Pasar de una E a su pareja cuenta como 1 casilla.\n\nCOMPRAR\nPagas el precio de la tienda en ese momento: normal, oferta o liquidación.\nPero en la caja puede pasar algo:\n- Todo bien: compras.\n- Sorpresa: te cobran precio de liquidación aunque la tienda no esté en liquidación.\n- Mala suerte (agotado, fila larga...): no compras; puedes quedarte y volver a intentar otro turno.\nSi no te alcanza la plata, no puedes comprar.\n\nCAJERO (casilla $, piso 2)\nTe da una cantidad al azar. Puedes quedarte varios turnos, pero desde el tercer turno\nseguido solo te da $20. Para volver a recibir lo completo, sal y regresa.\n\nFICHAS DE COMIDA\nMáximo 2 por jugador. Cuando el Altavoz te diga «avanza hasta N», puedes pulsar\n«Usar comida» para sumar hasta 3 casillas.\n\nÓRDENES ESPECIALES DEL ALTAVOZ\n- Baños: ve a la casilla WC (piso 1).\n- Cine con un amigo: tú y otro jugador van a Cinema Murallas y cada uno gana comida\n  (a ti se te suma sola; al amigo dásela escribiendo en el chat  !comida rojo  , etc.).\n- Avanza y manda a un amigo: mueves y luego pones el peón de otro jugador donde diga\n  (cualquier casilla, Juguetería La Popa o Heladería El Muelle; en la heladería puede tomar comida).\n- Alarma de seguridad: no te mueves este turno.\n- ¡Todos al cajero!: todos van a la casilla $ y cada uno recibe la misma cantidad.\n\nGANAR\nCon tus 6 compras, llega al Parqueadero y pulsa «Llegué al parqueadero». ¡El primero gana!\n\nNota: el movimiento es por honor, como en un juego de mesa. El script lleva la plata, las listas,\nlos precios, la comida y los turnos.\n</Text>\n   </VerticalLayout>\n  </VerticalScrollView>\n  <Button preferredHeight=\"40\" onClick=\"cerrarReglas\" color=\"#ffd23f\">Cerrar</Button>\n </VerticalLayout>\n</Panel>",
+ "ObjectStates": [
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "b0a4d1",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Centro Comercial Bahía Popa (maqueta 3D)",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/mall.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "file:///C:/ACompraCartagena/mall_colision.obj",
+    "Convex": false,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "b0a4d2",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Tablero base impreso",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/base.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/base.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/base_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00001",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 1",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop01.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00002",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 2",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop02.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00003",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 3",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop03.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00004",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 4",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop04.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00005",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 5",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop05.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00006",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 6",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop06.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00007",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 7",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop07.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00008",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 8",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop08.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00009",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 9",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop09.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00010",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 10",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop10.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00011",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 11",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop11.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00012",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 12",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop12.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00013",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 13",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop13.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00014",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 14",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop14.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00015",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 15",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop15.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00016",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 16",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop16.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00017",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 17",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop17.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00018",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Decoración 18",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/prop18.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00019",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Agua de la fuente",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/fuente_agua.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00020",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Carro",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/carro0.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00021",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 0.97,
+    "posZ": 2,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Carro",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/carro2.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00022",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": -3,
+    "posY": 12,
+    "posZ": -20,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Gaviota",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/gaviota.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "file:///C:/ACompraCartagena/sin_colision.obj",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00023",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 12,
+    "posZ": -20,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Gaviota",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/gaviota.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "file:///C:/ACompraCartagena/sin_colision.obj",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00024",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 3,
+    "posY": 12,
+    "posZ": -20,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Gaviota",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/gaviota.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "file:///C:/ACompraCartagena/sin_colision.obj",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": true,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": false,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "c00025",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 16,
+    "posZ": -25,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Avioneta",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "CustomMesh": {
+    "MeshURL": "file:///C:/ACompraCartagena/avioneta.obj",
+    "DiffuseURL": "file:///C:/ACompraCartagena/textura.jpg",
+    "NormalURL": "file:///C:/ACompraCartagena/textura_normal.jpg",
+    "ColliderURL": "file:///C:/ACompraCartagena/sin_colision.obj",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 4,
+    "CastShadows": true,
+    "CustomShader": {
+     "SpecularColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0
+     },
+     "SpecularIntensity": 0.35,
+     "SpecularSharpness": 6.0,
+     "FresnelStrength": 0.35
+    }
+   }
+  },
+  {
+   "Locked": false,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": true,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "a10001",
+   "Name": "PlayerPawn",
+   "Transform": {
+    "posX": -8.0,
+    "posY": 2,
+    "posZ": -17,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 0.6,
+    "scaleY": 0.6,
+    "scaleZ": 0.6
+   },
+   "Nickname": "Peón White",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   }
+  },
+  {
+   "Locked": false,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": true,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "a10002",
+   "Name": "PlayerPawn",
+   "Transform": {
+    "posX": -4.8,
+    "posY": 2,
+    "posZ": -17,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 0.6,
+    "scaleY": 0.6,
+    "scaleZ": 0.6
+   },
+   "Nickname": "Peón Red",
+   "ColorDiffuse": {
+    "r": 0.86,
+    "g": 0.1,
+    "b": 0.09
+   }
+  },
+  {
+   "Locked": false,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": true,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "a10003",
+   "Name": "PlayerPawn",
+   "Transform": {
+    "posX": -1.5999999999999996,
+    "posY": 2,
+    "posZ": -17,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 0.6,
+    "scaleY": 0.6,
+    "scaleZ": 0.6
+   },
+   "Nickname": "Peón Blue",
+   "ColorDiffuse": {
+    "r": 0.12,
+    "g": 0.53,
+    "b": 1
+   }
+  },
+  {
+   "Locked": false,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": true,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "Description": "",
+   "GUID": "a10004",
+   "Name": "PlayerPawn",
+   "Transform": {
+    "posX": 1.6000000000000014,
+    "posY": 2,
+    "posZ": -17,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 0.6,
+    "scaleY": 0.6,
+    "scaleZ": 0.6
+   },
+   "Nickname": "Peón Green",
+   "ColorDiffuse": {
+    "r": 0.19,
+    "g": 0.7,
+    "b": 0.17
+   }
+  }
+ ]
+}
